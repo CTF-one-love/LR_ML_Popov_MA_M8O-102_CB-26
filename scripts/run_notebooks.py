@@ -6,7 +6,7 @@ from nbclient import NotebookClient
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
-parser.add_argument("labs", nargs="*", default=["lab1", "lab2"])
+parser.add_argument("labs", nargs="*", default=["lab1", "lab2", "lab3", "lab4"])
 args = parser.parse_args()
 for lab in args.labs:
     path = ROOT / lab / f"{lab}.ipynb"

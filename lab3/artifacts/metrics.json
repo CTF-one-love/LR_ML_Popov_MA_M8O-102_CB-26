@@ -1,0 +1,17 @@
+{
+  "random_state": 42,
+  "data_sha256": "647e6a61683ed23f48c7b04e1e2be78835eca8758b32267603fc42a1479dbfb8",
+  "n_rows": 440,
+  "variant": "log1p",
+  "k": 2,
+  "ari": 0.5135430824813362,
+  "silhouette": 0.2903284869973543,
+  "min_cluster_size": 188,
+  "cluster_sizes": [
+    252,
+    188
+  ],
+  "ari_threshold": 0.3,
+  "min_cluster_threshold": 20,
+  "passed": true
+}

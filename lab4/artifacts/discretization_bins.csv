@@ -1,0 +1,16 @@
+feature,bin,left_exclusive,right_inclusive
+network_packet_size,Q1,-inf,413.0
+network_packet_size,Q2,413.0,585.0
+network_packet_size,Q3,585.0,inf
+login_attempts,Q1,-inf,3.0
+login_attempts,Q2,3.0,5.0
+login_attempts,Q3,5.0,inf
+session_duration,Q1,-inf,316.6817124377361
+session_duration,Q2,316.6817124377361,870.4871709568231
+session_duration,Q3,870.4871709568231,inf
+ip_reputation_score,Q1,-inf,0.23052359666649996
+ip_reputation_score,Q2,0.23052359666649996,0.400920846854401
+ip_reputation_score,Q3,0.400920846854401,inf
+failed_logins,Q1,-inf,1.0
+failed_logins,Q2,1.0,2.0
+failed_logins,Q3,2.0,inf

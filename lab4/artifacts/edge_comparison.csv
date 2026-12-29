@@ -1,0 +1,13 @@
+type,source,target
+coincident,login_attempts,failed_logins
+reversed_expert_direction,failed_logins,attack_detected
+reversed_expert_direction,ip_reputation_score,attack_detected
+reversed_expert_direction,login_attempts,attack_detected
+expert_only,browser_type,protocol_type
+expert_only,encryption_used,attack_detected
+expert_only,login_attempts,session_duration
+expert_only,protocol_type,encryption_used
+expert_only,protocol_type,network_packet_size
+expert_only,unusual_time_access,attack_detected
+automatic_only,attack_detected,browser_type
+automatic_only,browser_type,login_attempts

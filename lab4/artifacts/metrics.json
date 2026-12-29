@@ -1,0 +1,15 @@
+{
+  "random_state": 42,
+  "data_sha256": "01c9aa61d3002828fd11fae35ade5cefd2ad22fe00430f6771e04f91ef293673",
+  "n_rows": 9537,
+  "n_variables": 11,
+  "n_train": 7629,
+  "n_test": 1908,
+  "target": "attack_detected",
+  "n_bins": 3,
+  "bdeu_ess": 10,
+  "expert_balanced_accuracy": 0.7347143896923598,
+  "expert_log_loss": 0.49376676252896895,
+  "majority_balanced_accuracy": 0.5,
+  "passed": true
+}

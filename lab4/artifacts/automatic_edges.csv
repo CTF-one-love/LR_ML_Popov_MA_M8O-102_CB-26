@@ -1,0 +1,7 @@
+source,target
+attack_detected,browser_type
+attack_detected,failed_logins
+attack_detected,ip_reputation_score
+attack_detected,login_attempts
+browser_type,login_attempts
+login_attempts,failed_logins

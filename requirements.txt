@@ -1,3 +1,5 @@
-# Общая среда для ЛР 1–2. Требования ЛР 3–4 будут добавлены при реализации.
+# Общая среда для ЛР 1–4 (Python 3.12).
 -r lab1/requirements.txt
 -r lab2/requirements.txt
+-r lab3/requirements.txt
+-r lab4/requirements.txt

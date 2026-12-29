@@ -1,0 +1,11 @@
+variable,cpd_cells,MLE_zero,BDeu_zero,BDeu_min
+browser_type,5,0,0,0.048042937557271896
+protocol_type,15,0,0,0.04813805631244323
+network_packet_size,9,0,0,0.31956870841936225
+encryption_used,9,0,0,0.18846065611378757
+login_attempts,3,0,0,0.2140768861543832
+failed_logins,9,0,0,0.1580306698950767
+session_duration,9,0,0,0.325995379807039
+ip_reputation_score,3,0,0,0.33333333333333337
+unusual_time_access,2,0,0,0.15093598638565256
+attack_detected,324,57,0,0.00038074931465123367
