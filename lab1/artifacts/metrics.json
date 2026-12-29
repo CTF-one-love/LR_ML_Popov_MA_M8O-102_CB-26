@@ -1,0 +1,33 @@
+{
+  "lab": 1,
+  "task": "regression",
+  "dataset": "UCI Wine Quality",
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train": 4256,
+  "n_test": 1064,
+  "model": "Extra Trees",
+  "variant": "tuned",
+  "params": {
+    "n_estimators": 500,
+    "min_samples_leaf": 1,
+    "max_features": 0.65,
+    "max_depth": 16
+  },
+  "cv_r2": 0.3849035684071064,
+  "cv_mae": 0.5355638800345967,
+  "test_r2": 0.4135889306470186,
+  "test_mae": 0.5131351711536792,
+  "threshold": 0.4,
+  "passed": true,
+  "baseline_test_r2": 0.30900322384364676,
+  "baseline_test_mae": 0.5601999396811509,
+  "rounded_mae": 0.45112781954887216,
+  "raw_test_r2": 0.5163675165609547,
+  "raw_test_mae": 0.43900561208541866,
+  "duplicate_rows": 1177,
+  "raw_test_overlap": 359,
+  "data_sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+  "corr_density_alcohol": -0.6667867349954816,
+  "corr_density_sugar": 0.5342552574288902
+}

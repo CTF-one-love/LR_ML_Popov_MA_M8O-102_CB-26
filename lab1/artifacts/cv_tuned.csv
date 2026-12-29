@@ -1,0 +1,4 @@
+Model,CV R2 before,CV R2 after,CV MAE after,Params
+Random Forest,0.3721349408073437,0.38051775219594186,0.5354461702986476,"{'n_estimators': 500, 'min_samples_leaf': 3, 'max_features': 0.65, 'max_depth': None}"
+CatBoost,0.3805843358994538,0.38401890979906395,0.5357214521838587,"{'learning_rate': 0.06, 'l2_leaf_reg': 10, 'iterations': 700, 'depth': 8}"
+Extra Trees,0.3763073892770799,0.3849035684071064,0.5355638800345967,"{'n_estimators': 500, 'min_samples_leaf': 1, 'max_features': 0.65, 'max_depth': 16}"
