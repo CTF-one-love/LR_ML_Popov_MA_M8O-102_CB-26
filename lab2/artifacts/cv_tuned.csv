@@ -1,0 +1,4 @@
+Model,CV AP before,CV AP after,CV F1 after,Params
+Random Forest,0.5695840455953688,0.5575668278110307,0.47220244614542056,"{'n_estimators': 500, 'min_samples_leaf': 2, 'max_features': 0.85, 'max_depth': 20, 'class_weight': None}"
+CatBoost,0.574202235397918,0.5785037200652423,0.4926514314461687,"{'learning_rate': 0.06, 'l2_leaf_reg': 10, 'iterations': 700, 'depth': 8}"
+Extra Trees,0.5885177065998984,0.5703658781989761,0.5223407171396085,"{'n_estimators': 300, 'min_samples_leaf': 2, 'max_features': 0.85, 'max_depth': None, 'class_weight': 'balanced'}"
