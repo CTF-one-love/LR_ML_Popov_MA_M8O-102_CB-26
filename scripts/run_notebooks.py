@@ -15,6 +15,7 @@ for lab in args.labs:
     client = NotebookClient(notebook, timeout=1200, kernel_name="python3",
                             resources={"metadata":{"path":str(path.parent)}})
     client.execute()
+    notebook.metadata['execution_method'] = 'Standard Jupyter kernel via nbclient'
     nbformat.validate(notebook)
     nbformat.write(notebook, path)
     print(f"Completed {lab}", flush=True)

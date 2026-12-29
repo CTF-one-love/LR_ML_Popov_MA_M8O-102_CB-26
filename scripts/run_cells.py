@@ -8,6 +8,9 @@ import os
 import sys
 import traceback
 from pathlib import Path
+# Ограничиваем численные библиотеки до их импорта.
+for variable in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS'):
+    os.environ[variable] = '1'
 import nbformat
 from IPython.core.interactiveshell import InteractiveShell
 from IPython.utils.capture import capture_output
